@@ -1,9 +1,12 @@
 # vouch
 
+> [!IMPORTANT]
+> **This repository has moved and is archived.** Development continues at
+> [https://github.com/rdkcentral/vouch](https://github.com/rdkcentral/vouch).
+> Please open issues and pull requests there.
+
 Lightweight client authentication and credential management for downstream services.
 
-[![Build Status](https://github.com/xmidt-org/vouch/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/vouch/actions/workflows/ci.yml)
-[![codecov](https://codecov.io/gh/xmidt-org/vouch/branch/main/graph/badge.svg?token=tWY4sd44iI)](https://codecov.io/gh/xmidt-org/vouch)
 [![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/vouch/blob/main/LICENSE)
 [![GitHub Release](https://img.shields.io/github/release/xmidt-org/vouch.svg)](https://github.com/xmidt-org/vouch/releases)
 [![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/vouch)](https://pkg.go.dev/github.com/xmidt-org/vouch)

@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/vouch instead.
 module github.com/xmidt-org/vouch
 
 go 1.26.0
